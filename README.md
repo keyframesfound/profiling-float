@@ -28,11 +28,11 @@ We kept the MS5837, added an MPU6050 IMU to the same GPIO21/GPIO22 I²C bus, and
 
 Comparing the module photos with the PCB top view caught an MPU6050 header reversal. We moved the square VCC pad to the top and INT to the bottom so the module can sit component-side up with its body extending to the right. The TB6612FNG and Mini560 each seat 180° from the orientation in their reference photos. We checked the order of AIN1 and AIN2 at the driver header and verified that the 12 V input and 3.3 V output land at the correct ends of the Mini560.
 
-We also separated the motor supply and 3.3 V rails, verified the shared ground through the copper pours, and rechecked the small sensor pad clearances and mounting holes. The two plots below use the same viewing orientation.
+We also separated the motor supply and 3.3 V rails, verified the shared ground through the copper pours, and rechecked the small sensor pad clearances and mounting holes. The two views below use the same viewing orientation.
 
-| Top copper | Bottom copper, viewed from the top |
+| Top side | Bottom copper, viewed from the top |
 | --- | --- |
-| ![Rev N top copper, footprint outlines and board edge](docs/images/rev-n-top-copper.png) | ![Rev N bottom copper, footprint outlines and board edge, viewed from the top](docs/images/rev-n-bottom-copper.png) |
+| ![Rev N PCB top side showing footprints, traces and silkscreen](docs/images/rev-n-top-side.png) | ![Rev N bottom copper, footprint outlines and board edge, viewed from the top](docs/images/rev-n-bottom-copper.png) |
 
 ### 5. Verify before assembling
 
