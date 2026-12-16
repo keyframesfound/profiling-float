@@ -24,8 +24,6 @@ For Rev N, we switched to a reversible DC motor and a TB6612FNG driver. The two-
 
 We kept the MS5837, added an MPU6050 IMU to the same GPIO21/GPIO22 I²C bus, and added a two-pin input for a photoresistor. The DC driver uses PWM on GPIO27, direction inputs on GPIO26 and GPIO25, and standby on GPIO32. The LDR uses GPIO34 through a voltage divider.
 
-![Rev N assembly drawing showing the modules, connectors, resistors and capacitors](docs/images/rev-n-assembly.png)
-
 ### 4. Check the board against the physical modules
 
 Comparing the module photos with the PCB top view caught an MPU6050 header reversal. We moved the square VCC pad to the top and INT to the bottom so the module can sit component-side up with its body extending to the right. The TB6612FNG and Mini560 each seat 180° from the orientation in their reference photos. We checked the order of AIN1 and AIN2 at the driver header and verified that the 12 V input and 3.3 V output land at the correct ends of the Mini560.
